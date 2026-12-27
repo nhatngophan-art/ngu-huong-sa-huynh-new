@@ -1,0 +1,1340 @@
+<!DOCTYPE html>
+<html lang="vi" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ngự Hương Sa Huỳnh – Tinh hoa Nếp Ngự Quảng Ngãi</title>
+  <meta name="description" content="Ngự Hương Sa Huỳnh – Thương hiệu rượu đặc sản từ giống lúa Nếp Ngự vùng biển Sa Huỳnh (Quảng Ngãi): Rượu Nếp Đục, Ngâm Đòng Lúa Nếp Ngự và Chưng Cất tách độc tố, minh bạch truy xuất QR.">
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Google Fonts: Playfair Display + Be Vietnam Pro (tối ưu tiếng Việt) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400;1,500;1,600;1,700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;0,800;1,400;1,500;1,600;1,700&display=swap" rel="stylesheet">
+  <!-- Font Awesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            cream: '#F7F1E3',
+            creamDark: '#EFE6D2',
+            terracotta: '#8B261D',
+            terracottaLight: '#A83227',
+            deepBrown: '#2A1812',
+            riceGreen: '#3E6B48',
+            riceGreenLight: '#4E825A',
+            heritageGold: '#C88A2B',
+            heritageGoldLight: '#E0AD54',
+          },
+          fontFamily: {
+            serif: ['"Playfair Display"', 'Georgia', '"Times New Roman"', 'serif'],
+            sans: ['"Be Vietnam Pro"', 'system-ui', '-apple-system', '"Segoe UI"', 'Roboto', 'sans-serif'],
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    body {
+      background-color: #FBF6EC;
+      color: #2A1812;
+      font-family: 'Be Vietnam Pro', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+      font-size: 16px;
+      line-height: 1.65;
+      text-rendering: optimizeLegibility;
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+    }
+    /* Cố định chữ số đều hàng (lining-nums) cho phông serif */
+    .font-serif {
+      font-variant-numeric: lining-nums proportional-nums;
+      letter-spacing: -0.01em;
+    }
+    /* Độ cao dòng thoáng cho dấu tiếng Việt trên tiêu đề lớn */
+    .heading-display {
+      font-family: 'Playfair Display', Georgia, 'Times New Roman', serif;
+      line-height: 1.25;
+      letter-spacing: -0.01em;
+    }
+    /* Tránh cắt nét chữ nghiêng tiếng Việt ở cuối từ */
+    .italic-accent {
+      font-style: italic;
+      padding-right: 0.06em;
+    }
+    /* Số liệu thẳng cột, dễ so sánh */
+    .num-tabular {
+      font-variant-numeric: lining-nums tabular-nums;
+    }
+    /* Họa tiết viền gốm Sa Huỳnh cách điệu */
+    .sa-huynh-border {
+      background-image: repeating-linear-gradient(
+        45deg,
+        #D4A13E 0,
+        #D4A13E 2px,
+        transparent 0,
+        transparent 10px
+      );
+    }
+    .paper-texture {
+      background-color: #FBF6EC;
+      background-image: radial-gradient(#D4A13E18 1px, transparent 1px), radial-gradient(#8B261D0D 1px, #FBF6EC 1px);
+      background-size: 40px 40px;
+      background-position: 0 0, 20px 20px;
+    }
+    .gold-divider {
+      height: 2px;
+      background: linear-gradient(90deg, transparent, #D4A13E, transparent);
+    }
+    /* Hiệu ứng mở modal mượt */
+    @keyframes fadeInScale {
+      from { opacity: 0; transform: scale(0.95); }
+      to { opacity: 1; transform: scale(1); }
+    }
+    .modal-animate {
+      animation: fadeInScale 0.25s ease-out forwards;
+    }
+    /* Đảm bảo khoảng trống đầu trang khi nhảy neo (#id) */
+    section[id], div#bao-quan, footer[id] {
+      scroll-margin-top: 90px;
+    }
+    /* Chuyển động mượt cho mũi tên FAQ */
+    .faq-chevron {
+      transition: transform 0.25s ease;
+    }
+    .faq-btn[aria-expanded="true"] .faq-chevron {
+      transform: rotate(180deg);
+    }
+    /* Chuyển động cho nút lên đầu trang */
+    .floating-hidden {
+      opacity: 0;
+      pointer-events: none;
+      transform: translateY(10px);
+    }
+  </style>
+</head>
+<body class="paper-texture antialiased selection:bg-terracotta selection:text-cream">
+
+  <!-- 1. THANH ĐIỀU HƯỚNG CỐ ĐỊNH (HEADER) -->
+  <header class="fixed top-0 left-0 right-0 z-40 bg-cream/95 backdrop-blur-md border-b border-heritageGold/30 shadow-sm transition-all">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-20">
+        <!-- Logo & Tên thương hiệu -->
+        <a href="#top" class="flex items-center gap-3 group shrink-0">
+          <div class="w-11 h-11 rounded-full bg-terracotta text-heritageGoldLight flex items-center justify-center border-2 border-heritageGold shadow-sm group-hover:scale-105 transition-transform shrink-0">
+            <i class="fa-solid fa-wheat-awn text-lg"></i>
+          </div>
+          <div class="leading-tight">
+            <span class="font-serif font-bold text-xl sm:text-[22px] text-terracotta block leading-snug">Ngự Hương Sa Huỳnh</span>
+            <span class="font-sans text-[11px] font-semibold tracking-[0.14em] text-riceGreen uppercase block mt-0.5">Tinh hoa Nếp Ngự Quảng Ngãi</span>
+          </div>
+        </a>
+
+        <!-- Menu Desktop (chuyển sang lg để không bị chật trên máy tính bảng) -->
+        <nav class="hidden lg:flex items-center gap-5 xl:gap-7 font-sans text-sm font-semibold text-deepBrown">
+          <a href="#top" class="hover:text-terracotta transition-colors">Trang chủ</a>
+          <a href="#san-pham" class="hover:text-terracotta transition-colors">Sản phẩm</a>
+          <a href="#van-hoa-sa-huynh" class="hover:text-terracotta transition-colors">Văn hóa Sa Huỳnh</a>
+          <a href="#lua-nep-ngu" class="hover:text-terracotta transition-colors">Lúa Nếp Ngự</a>
+          <a href="#truy-xuat" class="hover:text-terracotta transition-colors">Truy xuất QR</a>
+          <a href="#hoi-dap" class="hover:text-terracotta transition-colors">Hỏi đáp</a>
+          <a href="#lien-he" class="px-5 py-2.5 rounded-full bg-terracotta text-cream hover:bg-terracottaLight transition-all shadow-sm">
+            Liên hệ
+          </a>
+        </nav>
+
+        <!-- Nút Menu Mobile / Tablet -->
+        <button id="mobileMenuBtn" class="lg:hidden p-2 rounded-lg text-deepBrown hover:bg-creamDark transition-colors" aria-label="Mở menu" aria-expanded="false">
+          <i class="fa-solid fa-bars text-2xl"></i>
+        </button>
+      </div>
+    </div>
+
+    <!-- Menu Mobile Dropdown -->
+    <div id="mobileMenu" class="hidden lg:hidden bg-cream border-t border-heritageGold/20 px-4 py-4 space-y-2 shadow-lg font-sans text-sm">
+      <a href="#top" class="block py-2 px-3 rounded-lg font-semibold text-deepBrown hover:bg-creamDark hover:text-terracotta">Trang chủ</a>
+      <a href="#san-pham" class="block py-2 px-3 rounded-lg font-semibold text-deepBrown hover:bg-creamDark hover:text-terracotta">Sản phẩm</a>
+      <a href="#bao-quan" class="block py-2 px-3 pl-6 rounded-lg font-medium text-deepBrown/85 hover:bg-creamDark hover:text-terracotta">↳ Bảo quản &amp; Thưởng thức</a>
+      <a href="#van-hoa-sa-huynh" class="block py-2 px-3 rounded-lg font-semibold text-deepBrown hover:bg-creamDark hover:text-terracotta">Văn hóa Sa Huỳnh</a>
+      <a href="#lua-nep-ngu" class="block py-2 px-3 rounded-lg font-semibold text-deepBrown hover:bg-creamDark hover:text-terracotta">Lúa Nếp Ngự</a>
+      <a href="#truy-xuat" class="block py-2 px-3 rounded-lg font-semibold text-deepBrown hover:bg-creamDark hover:text-terracotta">Truy xuất QR</a>
+      <a href="#hoi-dap" class="block py-2 px-3 rounded-lg font-semibold text-deepBrown hover:bg-creamDark hover:text-terracotta">Hỏi đáp thường gặp</a>
+      <a href="#lien-he" class="block py-2.5 px-3 rounded-lg font-semibold text-center bg-terracotta text-cream hover:bg-terracottaLight mt-2">Liên hệ / Đặt hàng</a>
+    </div>
+  </header>
+
+  <!-- 2. HERO BANNER -->
+  <section id="top" class="relative pt-32 pb-20 lg:pt-44 lg:pb-28 overflow-hidden bg-gradient-to-b from-creamDark via-cream to-creamDark">
+    <div class="absolute -top-24 -right-24 w-96 h-96 rounded-full bg-heritageGold/10 blur-3xl pointer-events-none"></div>
+    <div class="absolute -bottom-24 -left-24 w-96 h-96 rounded-full bg-riceGreen/10 blur-3xl pointer-events-none"></div>
+
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+        <!-- Cột chữ Hero -->
+        <div class="lg:col-span-7 text-center lg:text-left">
+          <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-riceGreen/10 border border-riceGreen/30 text-riceGreen font-sans text-xs font-bold tracking-[0.12em] uppercase mb-6">
+            <i class="fa-solid fa-award"></i>
+            <span>Thương hiệu Đặc sản Di sản Sa Huỳnh – Quảng Ngãi</span>
+          </div>
+          <h1 class="heading-display font-extrabold text-4xl sm:text-5xl lg:text-[56px] text-deepBrown leading-[1.22] mb-4">
+            <span class="text-terracotta">NGỰ HƯƠNG SA HUỲNH</span>
+          </h1>
+          <p class="font-serif italic font-medium text-xl sm:text-2xl lg:text-[28px] text-deepBrown/90 leading-[1.45] mb-5">
+            “Gửi hương Nếp Ngự Sa Huỳnh vào chén rượu nồng”
+          </p>
+          <p class="font-sans text-[15px] sm:text-base text-deepBrown/80 leading-[1.7] max-w-2xl mx-auto lg:mx-0 mb-8">
+            Kết tinh từ giống lúa nếp đặc sản quý hiếm vùng biển Sa Huỳnh (Quảng Ngãi), kết hợp quy trình lên men kiểm soát nhiệt độ và tháp lọc khử độc tố hiện đại — mang đến thức quà đậm bản sắc di sản và an toàn cho sức khỏe.
+          </p>
+          <div class="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-4 font-sans">
+            <a href="#san-pham" class="w-full sm:w-auto px-8 py-4 rounded-full bg-terracotta text-cream font-semibold text-sm sm:text-[15px] shadow-lg shadow-terracotta/25 hover:bg-terracottaLight hover:-translate-y-0.5 transition-all flex items-center justify-center gap-2">
+              <span>Khám phá sản phẩm</span>
+              <i class="fa-solid fa-arrow-down text-xs"></i>
+            </a>
+            <a href="#bao-quan" class="w-full sm:w-auto px-8 py-4 rounded-full bg-cream border-2 border-heritageGold text-deepBrown font-semibold text-sm sm:text-[15px] hover:bg-heritageGold/15 transition-all flex items-center justify-center gap-2">
+              <i class="fa-solid fa-temperature-low text-riceGreen"></i>
+              <span>Cách bảo quản &amp; dùng ngon</span>
+            </a>
+          </div>
+
+          <!-- Chỉ số nổi bật nhỏ -->
+          <div class="mt-10 pt-8 border-t border-heritageGold/30 grid grid-cols-3 gap-4 max-w-lg mx-auto lg:mx-0">
+            <div>
+              <p class="font-sans font-extrabold text-2xl sm:text-3xl text-terracotta num-tabular leading-tight">100%</p>
+              <p class="font-sans text-xs sm:text-[13px] text-deepBrown/75 font-medium mt-1">Nếp Ngự Sa Huỳnh</p>
+            </div>
+            <div>
+              <p class="font-sans font-extrabold text-2xl sm:text-3xl text-riceGreen num-tabular leading-tight">03</p>
+              <p class="font-sans text-xs sm:text-[13px] text-deepBrown/75 font-medium mt-1">Dòng rượu đặc sản</p>
+            </div>
+            <div>
+              <p class="font-sans font-extrabold text-2xl sm:text-3xl text-deepBrown leading-tight">QR</p>
+              <p class="font-sans text-xs sm:text-[13px] text-deepBrown/75 font-medium mt-1">Truy xuất lô chuẩn</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Cột minh họa chai rượu nghệ thuật -->
+        <div class="lg:col-span-5 flex justify-center">
+          <div class="relative w-full max-w-md aspect-[4/5] rounded-3xl bg-gradient-to-br from-deepBrown via-[#3E241B] to-deepBrown p-8 border-4 border-heritageGold shadow-2xl flex flex-col items-center justify-between text-center overflow-hidden">
+            <div class="absolute inset-3 border border-heritageGold/40 rounded-2xl pointer-events-none"></div>
+            <div class="relative z-10 pt-4">
+              <span class="font-sans text-heritageGoldLight text-xs font-semibold tracking-[0.18em] uppercase">Đặc sản Quảng Ngãi</span>
+              <h2 class="heading-display text-[28px] sm:text-3xl text-cream font-bold mt-2">Ngự Hương Sa Huỳnh</h2>
+            </div>
+
+            <div class="relative z-10 my-4 flex flex-col items-center">
+              <div class="w-40 h-40 rounded-full bg-heritageGold/15 border border-heritageGold/50 flex items-center justify-center relative">
+                <i class="fa-solid fa-wine-bottle text-7xl text-heritageGoldLight drop-shadow-md"></i>
+                <i class="fa-solid fa-wheat-awn text-4xl text-riceGreenLight absolute -right-2 bottom-3 rotate-12 drop-shadow"></i>
+                <i class="fa-solid fa-wheat-awn text-4xl text-riceGreenLight absolute -left-2 bottom-3 -rotate-12 -scale-x-100 drop-shadow"></i>
+              </div>
+              <p class="font-serif italic font-medium text-heritageGoldLight text-lg leading-[1.5] mt-6 px-4">
+                “Bản sắc Di sản • Nâng tầm Nông sản • Phát triển Bền vững”
+              </p>
+            </div>
+
+            <div class="relative z-10 pb-2 w-full flex items-center justify-center gap-3 font-sans text-xs text-cream/85 font-medium border-t border-heritageGold/30 pt-4 num-tabular">
+              <span>500ml</span>
+              <span class="w-1.5 h-1.5 rounded-full bg-heritageGold"></span>
+              <span>Chưng cất tách độc tố</span>
+              <span class="w-1.5 h-1.5 rounded-full bg-heritageGold"></span>
+              <span>Hạ thổ ổn định</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Đường viền họa tiết ngăn cách -->
+  <div class="h-2 w-full sa-huynh-border opacity-60"></div>
+
+  <!-- 3. CÂU CHUYỆN SỨ MỆNH -->
+  <section class="py-20 lg:py-24 bg-cream">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-3xl mx-auto mb-16">
+        <span class="font-sans text-riceGreen font-bold text-xs tracking-[0.18em] uppercase block mb-2.5">Di sản &amp; Sứ mệnh</span>
+        <h2 class="heading-display font-bold text-3xl sm:text-4xl lg:text-[42px] text-deepBrown mb-4">
+          Câu chuyện <span class="text-terracotta italic-accent">Nếp Ngự Sa Huỳnh</span>
+        </h2>
+        <div class="gold-divider w-32 mx-auto"></div>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+        <div class="bg-creamDark rounded-2xl p-8 border border-heritageGold/30 hover:border-heritageGold transition-all shadow-sm hover:shadow-md">
+          <div class="w-14 h-14 rounded-2xl bg-terracotta/10 text-terracotta flex items-center justify-center text-2xl mb-6">
+            <i class="fa-solid fa-landmark"></i>
+          </div>
+          <h3 class="font-sans font-bold text-lg text-deepBrown leading-snug mb-3">Giống lúa quý vùng di sản</h3>
+          <p class="font-sans text-[15px] text-deepBrown/80 leading-[1.65]">
+            Gắn liền với vùng đất văn hóa Sa Huỳnh lâu đời tại Quảng Ngãi, giống lúa Nếp Ngự nổi tiếng với hạt dẻo thơm, hàm lượng tinh bột cao và hậu vị ngọt thanh tự nhiên.
+          </p>
+        </div>
+
+        <div class="bg-creamDark rounded-2xl p-8 border border-heritageGold/30 hover:border-heritageGold transition-all shadow-sm hover:shadow-md">
+          <div class="w-14 h-14 rounded-2xl bg-riceGreen/10 text-riceGreen flex items-center justify-center text-2xl mb-6">
+            <i class="fa-solid fa-seedling"></i>
+          </div>
+          <h3 class="font-sans font-bold text-lg text-deepBrown leading-snug mb-3">Nâng tầm nông sản địa phương</h3>
+          <p class="font-sans text-[15px] text-deepBrown/80 leading-[1.65]">
+            Trước thực trạng Nếp Ngự chủ yếu bán thô giá trị thấp và rượu thủ công thiếu kiểm soát độc tố, Ngự Hương Sa Huỳnh đầu tư chế biến sâu thành 03 dòng rượu đặc sản có thương hiệu và kiểm soát chất lượng chặt chẽ.
+          </p>
+        </div>
+
+        <div class="bg-creamDark rounded-2xl p-8 border border-heritageGold/30 hover:border-heritageGold transition-all shadow-sm hover:shadow-md">
+          <div class="w-14 h-14 rounded-2xl bg-heritageGold/20 text-deepBrown flex items-center justify-center text-2xl mb-6">
+            <i class="fa-solid fa-hand-holding-heart"></i>
+          </div>
+          <h3 class="font-sans font-bold text-lg text-deepBrown leading-snug mb-3">Đầu ra bền vững cho nông hộ</h3>
+          <p class="font-sans text-[15px] text-deepBrown/80 leading-[1.65]">
+            Kết nối trực tiếp với hộ nông dân trồng lúa Nếp Ngự tại Sa Huỳnh, góp phần bảo tồn nguồn gen lúa quý, ổn định thu nhập và quảng bá nét đẹp văn hóa miền Trung.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4. BỘ SƯU TẬP 3 DÒNG SẢN PHẨM + BẢO QUẢN + SO SÁNH + COMBO -->
+  <section id="san-pham" class="py-20 lg:py-24 bg-creamDark border-y border-heritageGold/25">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-3xl mx-auto mb-16">
+        <span class="font-sans text-terracotta font-bold text-xs tracking-[0.18em] uppercase block mb-2.5">Bộ sưu tập chai 500ml</span>
+        <h2 class="heading-display font-bold text-3xl sm:text-4xl lg:text-[42px] text-deepBrown mb-4">
+          Ba dòng rượu <span class="text-riceGreen italic-accent">đặc sản</span>
+        </h2>
+        <p class="font-sans text-[15px] sm:text-base text-deepBrown/75 leading-[1.65]">
+          Chế biến từ 100% gạo nếp Ngự Sa Huỳnh. Bấm vào từng sản phẩm để xem đầy đủ thông số kỹ thuật, thành phần và hướng dẫn bảo quản.
+        </p>
+      </div>
+
+      <!-- 3 Thẻ sản phẩm -->
+      <div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
+        <!-- Sản phẩm 1: Nếp Đục (Dòng chủ lực) -->
+        <div class="bg-cream rounded-3xl border border-heritageGold/40 overflow-hidden shadow-md hover:shadow-xl transition-all flex flex-col group">
+          <div class="h-56 bg-gradient-to-br from-riceGreen via-[#355C3E] to-[#26442D] p-6 flex flex-col items-center justify-center text-center relative">
+            <span class="absolute top-4 left-4 px-3 py-1 rounded-full bg-cream/95 text-riceGreen font-sans text-[11px] font-bold uppercase tracking-[0.08em]">Dòng chủ lực</span>
+            <div class="w-24 h-24 rounded-full bg-cream/15 border border-heritageGoldLight/60 flex items-center justify-center mb-3 group-hover:scale-110 transition-transform">
+              <i class="fa-solid fa-glass-water text-4xl text-heritageGoldLight"></i>
+            </div>
+            <p class="font-sans text-cream text-[15px] font-semibold tracking-wide num-tabular">12 – 15% Vol • 500ml</p>
+          </div>
+          <div class="p-7 flex flex-col flex-grow">
+            <h3 class="font-serif font-bold text-[22px] leading-[1.35] text-deepBrown mb-2.5">Rượu Nếp Đục</h3>
+            <p class="font-sans font-extrabold text-2xl text-riceGreen num-tabular mb-4">95.000đ <span class="text-sm font-normal text-deepBrown/60">/ chai 500ml</span></p>
+            <p class="font-sans text-[15px] text-deepBrown/80 leading-[1.65] mb-6 flex-grow">
+              Nồng độ nhẹ dịu 12–15°, giữ nguyên cốt gạo nếp Ngự lên men tự nhiên, vị béo thơm gợi nhớ sữa nếp. Khuyến nghị bảo quản lạnh và lắc đều trước khi rót để giữ trọn hương vị.
+            </p>
+            <button onclick="openProductModal('nep_duc')" class="w-full py-3 rounded-xl bg-riceGreen text-cream font-sans font-semibold text-sm hover:bg-riceGreenLight transition-colors flex items-center justify-center gap-2">
+              <i class="fa-regular fa-eye"></i>
+              <span>Xem chi tiết</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Sản phẩm 2: Ngâm Đòng Lúa (Nổi bật) -->
+        <div class="bg-deepBrown text-cream rounded-3xl border-2 border-heritageGold overflow-hidden shadow-xl hover:shadow-2xl transition-all flex flex-col group lg:-translate-y-3">
+          <div class="h-56 bg-gradient-to-br from-[#3B241A] via-[#2A1812] to-[#1D100C] p-6 flex flex-col items-center justify-center text-center relative border-b border-heritageGold/30">
+            <span class="absolute top-4 left-4 px-3 py-1 rounded-full bg-heritageGold text-deepBrown font-sans text-[11px] font-bold uppercase tracking-[0.08em]">Quà biếu đặc trưng</span>
+            <div class="w-24 h-24 rounded-full bg-heritageGold/15 border border-heritageGold flex items-center justify-center mb-3 group-hover:scale-110 transition-transform">
+              <i class="fa-solid fa-wheat-awn text-4xl text-heritageGoldLight"></i>
+            </div>
+            <p class="font-sans text-heritageGoldLight text-[15px] font-semibold tracking-wide num-tabular">35 – 40% Vol • 500ml</p>
+          </div>
+          <div class="p-7 flex flex-col flex-grow">
+            <h3 class="font-serif font-bold text-[22px] leading-[1.35] text-cream mb-2.5">Rượu Ngâm Đòng Lúa Nếp Ngự</h3>
+            <p class="font-sans font-extrabold text-2xl text-heritageGoldLight num-tabular mb-4">185.000đ <span class="text-sm font-normal text-cream/70">/ chai 500ml</span></p>
+            <p class="font-sans text-[15px] text-cream/85 leading-[1.65] mb-6 flex-grow">
+              Cốt rượu nếp Ngự chưng cất ngâm cùng đòng lúa nếp non 3–6 tháng. Sắc vàng thanh nhẹ, hương sữa nếp tinh tế — lựa chọn hoàn hảo làm quà biếu đặc sản cao cấp.
+            </p>
+            <button onclick="openProductModal('ngam_dong')" class="w-full py-3 rounded-xl bg-heritageGold text-deepBrown font-sans font-semibold text-sm hover:bg-heritageGoldLight transition-colors flex items-center justify-center gap-2">
+              <i class="fa-regular fa-eye"></i>
+              <span>Xem chi tiết</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Sản phẩm 3: Chưng Cất (Dòng trải nghiệm) -->
+        <div class="bg-cream rounded-3xl border border-heritageGold/40 overflow-hidden shadow-md hover:shadow-xl transition-all flex flex-col group">
+          <div class="h-56 bg-gradient-to-br from-terracotta via-[#7A2018] to-[#591610] p-6 flex flex-col items-center justify-center text-center relative">
+            <span class="absolute top-4 left-4 px-3 py-1 rounded-full bg-cream/95 text-terracotta font-sans text-[11px] font-bold uppercase tracking-[0.08em]">Dòng trải nghiệm</span>
+            <div class="w-24 h-24 rounded-full bg-cream/15 border border-heritageGoldLight/60 flex items-center justify-center mb-3 group-hover:scale-110 transition-transform">
+              <i class="fa-solid fa-wine-bottle text-4xl text-heritageGoldLight"></i>
+            </div>
+            <p class="font-sans text-cream text-[15px] font-semibold tracking-wide num-tabular">35 – 40% Vol • 500ml</p>
+          </div>
+          <div class="p-7 flex flex-col flex-grow">
+            <h3 class="font-serif font-bold text-[22px] leading-[1.35] text-deepBrown mb-2.5">Rượu Nếp Ngự Chưng Cất</h3>
+            <p class="font-sans font-extrabold text-2xl text-terracotta num-tabular mb-4">155.000đ <span class="text-sm font-normal text-deepBrown/60">/ chai 500ml</span></p>
+            <p class="font-sans text-[15px] text-deepBrown/80 leading-[1.65] mb-6 flex-grow">
+              Hương vị truyền thống đậm đà, chưng cất tách đầu – cuối và lọc khử độc tố andehit, methanol. Chai thủy tinh dày dặn, nhãn hoa văn Sa Huỳnh sang trọng.
+            </p>
+            <button onclick="openProductModal('chung_cat')" class="w-full py-3 rounded-xl bg-deepBrown text-cream font-sans font-semibold text-sm hover:bg-terracotta transition-colors flex items-center justify-center gap-2">
+              <i class="fa-regular fa-eye"></i>
+              <span>Xem chi tiết</span>
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- HƯỚNG DẪN BẢO QUẢN & THƯỞNG THỨC (2 CỘT) -->
+      <div id="bao-quan" class="mt-16 bg-cream rounded-3xl p-6 sm:p-10 border border-heritageGold/45 shadow-md">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-8 pb-5 border-b border-heritageGold/30">
+          <div>
+            <span class="font-sans text-riceGreen font-bold text-xs tracking-[0.18em] uppercase block mb-2">Giữ trọn hương vị Nếp Ngự</span>
+            <h3 class="heading-display font-bold text-2xl sm:text-3xl text-deepBrown">
+              Hướng dẫn <span class="text-terracotta italic-accent">bảo quản &amp; thưởng thức</span>
+            </h3>
+          </div>
+          <p class="font-sans text-sm text-deepBrown/70 max-w-md leading-relaxed">
+            Hai nhóm nồng độ có đặc tính lưu trữ khác nhau. Vui lòng xem thêm hạn sử dụng in trên nhãn phụ của từng lô chai.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-6 font-sans">
+          <!-- Cột 1: Rượu Nếp Đục -->
+          <div class="rounded-2xl bg-riceGreen/5 border border-riceGreen/30 p-6 sm:p-7 flex flex-col">
+            <div class="flex items-start justify-between gap-3 mb-4">
+              <div class="flex items-center gap-3">
+                <div class="w-11 h-11 rounded-xl bg-riceGreen text-cream flex items-center justify-center shrink-0">
+                  <i class="fa-solid fa-snowflake text-lg"></i>
+                </div>
+                <div>
+                  <h4 class="font-bold text-[17px] text-deepBrown leading-snug">Rượu Nếp Đục</h4>
+                  <span class="text-xs font-semibold text-riceGreen num-tabular">12 – 15% Vol • Dòng chủ lực</span>
+                </div>
+              </div>
+              <span class="px-2.5 py-1 rounded-full bg-riceGreen/15 text-riceGreen text-[11px] font-bold uppercase tracking-[0.06em] shrink-0">Cần giữ mát</span>
+            </div>
+
+            <ul class="space-y-3 text-[14.5px] text-deepBrown/85 leading-[1.6] flex-grow">
+              <li class="flex items-start gap-2.5">
+                <i class="fa-solid fa-temperature-low text-riceGreen mt-1 shrink-0"></i>
+                <span><strong>Nhiệt độ lưu trữ:</strong> Dòng lên men nhẹ, nhạy cảm với nhiệt cao. Khuyến nghị bảo quản trong ngăn mát tủ lạnh ngay khi nhận hàng, tránh nơi nóng ẩm và ánh nắng trực tiếp để hạn chế rượu bị chua hoặc lên men tiếp.</span>
+              </li>
+              <li class="flex items-start gap-2.5">
+                <i class="fa-solid fa-arrows-rotate text-riceGreen mt-1 shrink-0"></i>
+                <span><strong>Hiện tượng lắng tự nhiên:</strong> Lớp bột gạo mịn lắng đáy hoặc tách nhẹ sau khi để yên là đặc tính hoàn toàn bình thường của rượu nếp đục nguyên chất. Chỉ cần lắc đều nhẹ tay trước khi rót.</span>
+              </li>
+              <li class="flex items-start gap-2.5">
+                <i class="fa-solid fa-champagne-glasses text-riceGreen mt-1 shrink-0"></i>
+                <span><strong>Sau khi mở nắp &amp; thưởng thức:</strong> Ngon nhất khi ướp lạnh, rót ra ly mát. Sau khi khui, nên đậy kín nắp, tiếp tục giữ lạnh và dùng sớm theo hướng dẫn hạn sử dụng in trên nhãn phụ.</span>
+              </li>
+              <li class="flex items-start gap-2.5">
+                <i class="fa-solid fa-truck-fast text-riceGreen mt-1 shrink-0"></i>
+                <span><strong>Khi vận chuyển xa:</strong> Tránh phơi nắng trực tiếp hoặc để lâu trong cốp xe nóng; khi nhận nên đặt chai đứng yên cho ổn định và làm mát trước khi thưởng thức.</span>
+              </li>
+            </ul>
+          </div>
+
+          <!-- Cột 2: Rượu Chưng Cất & Ngâm Đòng Lúa -->
+          <div class="rounded-2xl bg-terracotta/5 border border-terracotta/25 p-6 sm:p-7 flex flex-col">
+            <div class="flex items-start justify-between gap-3 mb-4">
+              <div class="flex items-center gap-3">
+                <div class="w-11 h-11 rounded-xl bg-terracotta text-cream flex items-center justify-center shrink-0">
+                  <i class="fa-solid fa-box-archive text-lg"></i>
+                </div>
+                <div>
+                  <h4 class="font-bold text-[17px] text-deepBrown leading-snug">Chưng Cất &amp; Ngâm Đòng Lúa</h4>
+                  <span class="text-xs font-semibold text-terracotta num-tabular">35 – 40% Vol • Độ cồn truyền thống</span>
+                </div>
+              </div>
+              <span class="px-2.5 py-1 rounded-full bg-terracotta/15 text-terracotta text-[11px] font-bold uppercase tracking-[0.06em] shrink-0">Ổn định cao</span>
+            </div>
+
+            <ul class="space-y-3 text-[14.5px] text-deepBrown/85 leading-[1.6] flex-grow">
+              <li class="flex items-start gap-2.5">
+                <i class="fa-solid fa-sun-plant-wilt text-terracotta mt-1 shrink-0"></i>
+                <span><strong>Nơi bảo quản:</strong> Đặt ở nơi khô ráo, thoáng mát, nhiệt độ phòng ổn định và tránh ánh nắng trực tiếp chiếu vào chai — đặc biệt quan trọng với dòng <em>Ngâm Đòng Lúa</em> để giữ sắc vàng thanh và hương sữa nếp dịu.</span>
+              </li>
+              <li class="flex items-start gap-2.5">
+                <i class="fa-solid fa-bottle-droplet text-terracotta mt-1 shrink-0"></i>
+                <span><strong>Đậy kín nắp sau khi rót:</strong> Rượu có nồng độ cao dễ bay hương khi hở nắp lâu. Sau mỗi lần sử dụng nên vặn chặt nắp chai, dựng thẳng đứng để bảo vệ mùi thơm đặc trưng.</span>
+              </li>
+              <li class="flex items-start gap-2.5">
+                <i class="fa-solid fa-temperature-half text-terracotta mt-1 shrink-0"></i>
+                <span><strong>Thưởng thức linh hoạt:</strong> Không cần ướp lạnh sâu khi lưu trữ dài ngày. Thưởng thức ngon ở nhiệt độ mát dịu hoặc nhiệt độ phòng; thích hợp dùng kèm các món nướng, hải sản miền Trung hoặc mâm cơm sum họp.</span>
+              </li>
+              <li class="flex items-start gap-2.5">
+                <i class="fa-solid fa-shield-halved text-terracotta mt-1 shrink-0"></i>
+                <span><strong>Giữ nguyên hộp quà:</strong> Đối với chai làm quà biếu, nên giữ nguyên trong hộp giấy cứng và tránh nguồn nhiệt cao (gần bếp nấu, cốp xe nóng kéo dài) cho đến lúc trao tặng.</span>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <!-- BẢNG SO SÁNH NHANH 3 DÒNG SẢN PHẨM -->
+      <div class="mt-12">
+        <div class="flex items-center justify-between flex-wrap gap-2 mb-5">
+          <h3 class="heading-display font-bold text-xl sm:text-2xl text-deepBrown">
+            So sánh nhanh <span class="text-riceGreen italic-accent">để chọn đúng gu</span>
+          </h3>
+          <span class="font-sans text-xs text-deepBrown/60 md:hidden">← Vuốt ngang để xem đủ bảng →</span>
+        </div>
+
+        <div class="overflow-x-auto rounded-2xl border border-heritageGold/40 bg-cream shadow-sm">
+          <table class="w-full min-w-[700px] text-left font-sans text-sm border-collapse">
+            <thead>
+              <tr class="bg-deepBrown text-cream">
+                <th class="py-4 px-5 font-semibold w-[22%]">Dòng sản phẩm</th>
+                <th class="py-4 px-4 font-semibold w-[14%]">Nồng độ</th>
+                <th class="py-4 px-4 font-semibold w-[22%]">Hương vị chủ đạo</th>
+                <th class="py-4 px-4 font-semibold w-[20%]">Bảo quản chính</th>
+                <th class="py-4 px-4 font-semibold w-[22%]">Gợi ý thưởng thức / dịp dùng</th>
+              </tr>
+            </thead>
+            <tbody class="divide-y divide-heritageGold/25">
+              <tr class="hover:bg-riceGreen/5 transition-colors">
+                <td class="py-4 px-5">
+                  <span class="font-bold text-deepBrown block">Rượu Nếp Đục</span>
+                  <span class="text-xs font-semibold text-riceGreen num-tabular">95.000đ • Chủ lực</span>
+                </td>
+                <td class="py-4 px-4 font-semibold text-riceGreen num-tabular">12 – 15% Vol</td>
+                <td class="py-4 px-4 text-deepBrown/80">Béo nhẹ, thơm sữa nếp, êm dịu dễ uống</td>
+                <td class="py-4 px-4 text-deepBrown/80">Ngăn mát tủ lạnh, lắc đều trước khi rót</td>
+                <td class="py-4 px-4 text-deepBrown/80">Uống lạnh cùng bạn bè, món hải sản, tiệc nhẹ</td>
+              </tr>
+              <tr class="bg-heritageGold/5 hover:bg-heritageGold/10 transition-colors">
+                <td class="py-4 px-5">
+                  <span class="font-bold text-deepBrown block">Ngâm Đòng Lúa Nếp Ngự</span>
+                  <span class="text-xs font-semibold text-heritageGold num-tabular">185.000đ • Quà biếu</span>
+                </td>
+                <td class="py-4 px-4 font-semibold text-deepBrown num-tabular">35 – 40% Vol</td>
+                <td class="py-4 px-4 text-deepBrown/80">Vàng thanh nhẹ, hương sữa nếp non tinh tế</td>
+                <td class="py-4 px-4 text-deepBrown/80">Khô ráo, tránh nắng giữ sắc và hương</td>
+                <td class="py-4 px-4 text-deepBrown/80">Quà biếu đối tác, lễ Tết, dịp trang trọng</td>
+              </tr>
+              <tr class="hover:bg-terracotta/5 transition-colors">
+                <td class="py-4 px-5">
+                  <span class="font-bold text-deepBrown block">Nếp Ngự Chưng Cất</span>
+                  <span class="text-xs font-semibold text-terracotta num-tabular">155.000đ • Trải nghiệm</span>
+                </td>
+                <td class="py-4 px-4 font-semibold text-terracotta num-tabular">35 – 40% Vol</td>
+                <td class="py-4 px-4 text-deepBrown/80">Đậm đà truyền thống, hậu ngọt sâu, đã lọc độc tố</td>
+                <td class="py-4 px-4 text-deepBrown/80">Thoáng mát, đậy kín nắp sau khi rót</td>
+                <td class="py-4 px-4 text-deepBrown/80">Mâm cơm sum họp, món nướng, thưởng thức truyền thống</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <!-- GỢI Ý BỘ QUÀ BIẾU DOANH NGHIỆP / TRẢI NGHIỆM TRỌN BỘ -->
+      <div class="mt-10 rounded-3xl bg-gradient-to-r from-deepBrown via-[#3C2218] to-deepBrown border-2 border-heritageGold/70 p-7 sm:p-9 text-cream shadow-lg flex flex-col lg:flex-row items-start lg:items-center justify-between gap-6">
+        <div class="max-w-2xl">
+          <div class="inline-flex items-center gap-2 text-heritageGoldLight font-sans text-xs font-bold uppercase tracking-[0.14em] mb-2">
+            <i class="fa-solid fa-gift"></i>
+            <span>Bộ sưu tập &amp; Đặt sỉ doanh nghiệp</span>
+          </div>
+          <h3 class="heading-display font-bold text-2xl sm:text-[26px] text-cream mb-2">
+            Bộ quà tặng trọn vẹn 03 hương vị Nếp Ngự Sa Huỳnh
+          </h3>
+          <p class="font-sans text-[14.5px] sm:text-[15px] text-cream/80 leading-[1.65]">
+            Kết hợp cả 03 dòng sản phẩm (Nếp Đục, Ngâm Đòng Lúa, Chưng Cất) trong quy cách hộp quà mang họa tiết gốm cổ Sa Huỳnh — phù hợp biếu tặng đối tác, sự kiện hoặc khách hàng du lịch. Liên hệ để nhận báo giá theo số lượng.
+          </p>
+        </div>
+        <button onclick="selectGiftBoxOrder()" class="w-full lg:w-auto px-7 py-3.5 rounded-full bg-heritageGold text-deepBrown font-sans font-bold text-sm hover:bg-heritageGoldLight transition-colors shrink-0 flex items-center justify-center gap-2 shadow-md">
+          <i class="fa-solid fa-envelope-open-text"></i>
+          <span>Yêu cầu báo giá bộ quà</span>
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5. CÂU CHUYỆN VĂN HÓA SA HUỲNH -->
+  <section id="van-hoa-sa-huynh" class="py-20 lg:py-24 bg-cream">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-3xl mx-auto mb-16">
+        <span class="font-sans text-terracotta font-bold text-xs tracking-[0.18em] uppercase block mb-2.5">Hồn cốt di sản Quảng Ngãi</span>
+        <h2 class="heading-display font-bold text-3xl sm:text-4xl lg:text-[42px] text-deepBrown mb-4">
+          Câu chuyện <span class="text-terracotta italic-accent">Văn hóa Sa Huỳnh</span>
+        </h2>
+        <div class="gold-divider w-32 mx-auto"></div>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
+        <div class="lg:col-span-6 space-y-5 font-sans text-deepBrown/85 leading-[1.7] text-[15px] sm:text-base">
+          <p>
+            Nằm bên bờ biển miền Trung đầy nắng gió thuộc thị xã Đức Phổ (tỉnh Quảng Ngãi), <strong class="text-deepBrown font-semibold">văn hóa Sa Huỳnh</strong> là một trong ba cái nôi văn minh cổ đại rực rỡ nhất Việt Nam, tồn tại cách đây hàng nghìn năm. Dấu ấn của người Sa Huỳnh cổ được lưu giữ sống động qua những khu <strong class="text-terracotta font-semibold">mộ chum gốm nung</strong> độc đáo, nghệ thuật trang trí gốm tinh xảo và trang sức đá quý, thủy tinh tinh mỹ.
+          </p>
+          <p>
+            Lấy cảm hứng trực tiếp từ mạch nguồn di sản ấy, <strong class="text-terracotta font-semibold">Ngự Hương Sa Huỳnh</strong> không chỉ làm ra một thức uống truyền thống, mà còn gửi gắm câu chuyện quê hương qua từng chi tiết bao bì: họa tiết sóng nước, đường kỷ hà hình học của gốm cổ Sa Huỳnh được tái hiện trang nhã trên nền giấy mỹ thuật ấm, biến mỗi chai rượu thành một món quà văn hóa đáng tự hào.
+          </p>
+        </div>
+
+        <div class="lg:col-span-6 grid grid-cols-1 sm:grid-cols-2 gap-6">
+          <div class="bg-creamDark rounded-2xl p-6 border border-heritageGold/40 shadow-sm">
+            <div class="w-12 h-12 rounded-xl bg-terracotta/10 text-terracotta flex items-center justify-center text-xl mb-4">
+              <i class="fa-solid fa-jar"></i>
+            </div>
+            <h3 class="font-sans font-bold text-[17px] text-deepBrown leading-snug mb-2">Di sản Mộ Chum</h3>
+            <p class="font-sans text-[14.5px] text-deepBrown/75 leading-[1.65]">
+              Biểu tượng khảo cổ đặc trưng của người Sa Huỳnh cổ với kỹ thuật chế tác gốm nung lớn, bền bỉ cùng thời gian — gợi cảm hứng cho quy trình ủ rượu chum sành hạ thổ.
+            </p>
+          </div>
+
+          <div class="bg-creamDark rounded-2xl p-6 border border-heritageGold/40 shadow-sm">
+            <div class="w-12 h-12 rounded-xl bg-heritageGold/20 text-deepBrown flex items-center justify-center text-xl mb-4">
+              <i class="fa-solid fa-gem"></i>
+            </div>
+            <h3 class="font-sans font-bold text-[17px] text-deepBrown leading-snug mb-2">Khuyên tai hai đầu thú</h3>
+            <p class="font-sans text-[14.5px] text-deepBrown/75 leading-[1.65]">
+              Kiệt tác điêu khắc trang sức bằng đá ngọc, thủy tinh thể hiện tư duy thẩm mỹ tinh tế và giao thương biển sớm của cư dân Sa Huỳnh xưa.
+            </p>
+          </div>
+
+          <div class="bg-creamDark rounded-2xl p-6 border border-heritageGold/40 shadow-sm sm:col-span-2">
+            <div class="flex flex-col sm:flex-row sm:items-center gap-4">
+              <div class="w-12 h-12 rounded-xl bg-riceGreen/10 text-riceGreen flex items-center justify-center text-xl shrink-0">
+                <i class="fa-solid fa-palette"></i>
+              </div>
+              <div>
+                <h3 class="font-sans font-bold text-[17px] text-deepBrown leading-snug mb-1.5">Hoa văn gốm cổ trên bao bì Ngự Hương Sa Huỳnh</h3>
+                <p class="font-sans text-[14.5px] text-deepBrown/75 leading-[1.65]">
+                  Đường viền sóng nước, họa tiết tam giác và hình học cân đối từ gốm cổ Sa Huỳnh được đưa lên nhãn mặt trước, nhãn phụ mặt sau và hộp quà tặng — kết nối trọn vẹn di sản nghìn năm với ẩm thực bản địa hiện đại.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 6. VÙNG NGUYÊN LIỆU, GIỐNG LÚA NẾP NGỰ & QUY TRÌNH 5 BƯỚC -->
+  <section id="lua-nep-ngu" class="py-20 lg:py-24 bg-creamDark border-t border-heritageGold/25">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-3xl mx-auto mb-16">
+        <span class="font-sans text-riceGreen font-bold text-xs tracking-[0.18em] uppercase block mb-2.5">Từ đồng ruộng đến chén rượu</span>
+        <h2 class="heading-display font-bold text-3xl sm:text-4xl lg:text-[42px] text-deepBrown mb-4">
+          Giống lúa <span class="text-riceGreen italic-accent">Nếp Ngự Sa Huỳnh</span>
+        </h2>
+        <p class="font-sans text-[15px] sm:text-base text-deepBrown/75 leading-[1.65]">
+          Nguồn nguyên liệu đặc sản làm nên hương vị ngọt hậu và mùi thơm sữa nếp không thể trộn lẫn.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-8 mb-16">
+        <div class="bg-cream rounded-2xl p-7 border border-riceGreen/30 shadow-sm">
+          <div class="w-12 h-12 rounded-xl bg-riceGreen/15 text-riceGreen flex items-center justify-center text-xl mb-4">
+            <i class="fa-solid fa-sun"></i>
+          </div>
+          <h3 class="font-sans font-bold text-lg text-deepBrown leading-snug mb-2">Đất phù sa pha cát &amp; Nắng gió</h3>
+          <p class="font-sans text-[15px] text-deepBrown/80 leading-[1.65]">
+            Sinh trưởng trên vùng đất phù sa pha cát ven biển Sa Huỳnh, đón trọn nắng gió miền Trung giúp hạt lúa tích tụ hương thơm và vị ngọt tự nhiên đặc trưng.
+          </p>
+        </div>
+
+        <div class="bg-cream rounded-2xl p-7 border border-riceGreen/30 shadow-sm">
+          <div class="w-12 h-12 rounded-xl bg-heritageGold/20 text-deepBrown flex items-center justify-center text-xl mb-4">
+            <i class="fa-solid fa-wheat-awn"></i>
+          </div>
+          <h3 class="font-sans font-bold text-lg text-deepBrown leading-snug mb-2">Hạt dẻo thơm, giàu tinh bột</h3>
+          <p class="font-sans text-[15px] text-deepBrown/80 leading-[1.65]">
+            Hạt Nếp Ngự tròn đầy, hàm lượng tinh bột cao và độ dẻo mịn vượt trội — là điều kiện lý tưởng cho quá trình lên men êm và tạo hậu vị sâu lắng.
+          </p>
+        </div>
+
+        <div class="bg-cream rounded-2xl p-7 border border-riceGreen/30 shadow-sm">
+          <div class="w-12 h-12 rounded-xl bg-terracotta/10 text-terracotta flex items-center justify-center text-xl mb-4">
+            <i class="fa-solid fa-hand-holding-heart"></i>
+          </div>
+          <h3 class="font-sans font-bold text-lg text-deepBrown leading-snug mb-2">Gắn kết sinh kế nông hộ</h3>
+          <p class="font-sans text-[15px] text-deepBrown/80 leading-[1.65]">
+            Ngự Hương Sa Huỳnh liên kết thu mua Nếp Ngự và đòng lúa non trực tiếp từ nông hộ địa phương, góp phần bảo tồn nguồn gen lúa quý và nâng cao giá trị kinh tế bền vững.
+          </p>
+        </div>
+      </div>
+
+      <div class="text-center max-w-2xl mx-auto mb-10">
+        <h3 class="heading-display font-bold text-2xl sm:text-3xl text-deepBrown">
+          Quy trình <span class="text-terracotta italic-accent">5 bước</span> kiểm soát chất lượng
+        </h3>
+      </div>
+
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-6">
+        <div class="bg-cream rounded-2xl p-6 border border-heritageGold/35 relative flex flex-col items-center text-center shadow-sm">
+          <div class="w-12 h-12 rounded-full bg-terracotta text-cream font-sans font-bold text-lg num-tabular flex items-center justify-center mb-4 shadow-sm">1</div>
+          <h4 class="font-sans font-bold text-[15.5px] text-deepBrown leading-snug mb-2">Tuyển chọn Nếp Ngự &amp; đòng lúa</h4>
+          <p class="font-sans text-sm text-deepBrown/75 leading-[1.6]">
+            Lựa chọn hạt Nếp Ngự Sa Huỳnh đạt chuẩn và đòng lúa non đúng thời điểm.
+          </p>
+        </div>
+
+        <div class="bg-cream rounded-2xl p-6 border border-heritageGold/35 relative flex flex-col items-center text-center shadow-sm">
+          <div class="w-12 h-12 rounded-full bg-riceGreen text-cream font-sans font-bold text-lg num-tabular flex items-center justify-center mb-4 shadow-sm">2</div>
+          <h4 class="font-sans font-bold text-[15.5px] text-deepBrown leading-snug mb-2">Lên men kiểm soát</h4>
+          <p class="font-sans text-sm text-deepBrown/75 leading-[1.6]">
+            Theo dõi nhiệt độ, độ ẩm và pH giúp ổn định hương thơm giữa các mẻ ủ.
+          </p>
+        </div>
+
+        <div class="bg-cream rounded-2xl p-6 border border-heritageGold/35 relative flex flex-col items-center text-center shadow-sm">
+          <div class="w-12 h-12 rounded-full bg-terracotta text-cream font-sans font-bold text-lg num-tabular flex items-center justify-center mb-4 shadow-sm">3</div>
+          <h4 class="font-sans font-bold text-[15.5px] text-deepBrown leading-snug mb-2">Chưng cất &amp; Lọc</h4>
+          <p class="font-sans text-sm text-deepBrown/75 leading-[1.6]">
+            Tách rượu đầu – cuối và lọc khử độc tố andehit, methanol an toàn sức khỏe.
+          </p>
+        </div>
+
+        <div class="bg-cream rounded-2xl p-6 border border-heritageGold/35 relative flex flex-col items-center text-center shadow-sm">
+          <div class="w-12 h-12 rounded-full bg-riceGreen text-cream font-sans font-bold text-lg num-tabular flex items-center justify-center mb-4 shadow-sm">4</div>
+          <h4 class="font-sans font-bold text-[15.5px] text-deepBrown leading-snug mb-2">Ủ chum sành 3–6 tháng</h4>
+          <p class="font-sans text-sm text-deepBrown/75 leading-[1.6]">
+            Hạ thổ chum sành hoặc ngâm đòng lúa nếp non cho rượu êm dịu, hậu ngọt.
+          </p>
+        </div>
+
+        <div class="bg-cream rounded-2xl p-6 border border-heritageGold/35 relative flex flex-col items-center text-center sm:col-span-2 lg:col-span-1 shadow-sm">
+          <div class="w-12 h-12 rounded-full bg-deepBrown text-heritageGoldLight font-sans font-bold text-lg num-tabular flex items-center justify-center mb-4 shadow-sm">5</div>
+          <h4 class="font-sans font-bold text-[15.5px] text-deepBrown leading-snug mb-2">Đóng chai &amp; Mã QR</h4>
+          <p class="font-sans text-sm text-deepBrown/75 leading-[1.6]">
+            Đóng chai thủy tinh 500ml, dán nhãn Sa Huỳnh và gắn mã QR truy xuất lô.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 7. TRUY XUẤT NGUỒN GỐC BẰNG MÃ QR -->
+  <section id="truy-xuat" class="py-20 lg:py-24 bg-deepBrown text-cream relative overflow-hidden">
+    <div class="absolute top-0 right-0 w-96 h-96 bg-heritageGold/10 rounded-full blur-3xl pointer-events-none"></div>
+    <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+      <div class="text-center max-w-2xl mx-auto mb-12">
+        <span class="font-sans text-heritageGoldLight font-bold text-xs tracking-[0.18em] uppercase block mb-2.5">Minh bạch nguồn gốc</span>
+        <h2 class="heading-display font-bold text-3xl sm:text-4xl lg:text-[42px] text-cream mb-4">
+          Truy xuất <span class="text-heritageGoldLight italic-accent">mã QR</span> lô sản xuất
+        </h2>
+        <p class="font-sans text-[15px] sm:text-base text-cream/80 leading-[1.65]">
+          Nhập mã lô in trên nhãn phụ mặt sau chai (hoặc nhấn phím Enter) để kiểm tra vùng trồng Nếp Ngự, ngày đóng lô, quy trình và khuyến nghị bảo quản.
+        </p>
+      </div>
+
+      <div class="bg-cream text-deepBrown rounded-3xl p-6 sm:p-10 shadow-2xl border-2 border-heritageGold">
+        <div class="flex flex-col sm:flex-row gap-4 mb-6">
+          <div class="relative flex-grow">
+            <i class="fa-solid fa-qrcode absolute left-4 top-1/2 -translate-y-1/2 text-terracotta text-lg"></i>
+            <input
+              type="text"
+              id="qrBatchInput"
+              value="SH-2026-03"
+              placeholder="Nhập mã lô (ví dụ: SH-2026-03)"
+              class="w-full pl-12 pr-4 py-3.5 rounded-xl bg-creamDark border border-heritageGold/50 focus:outline-none focus:ring-2 focus:ring-terracotta font-sans font-semibold text-[15px] text-deepBrown num-tabular"
+            >
+          </div>
+          <button
+            onclick="lookupBatch()"
+            class="px-7 py-3.5 rounded-xl bg-terracotta text-cream font-sans font-semibold text-sm sm:text-[15px] hover:bg-terracottaLight transition-all flex items-center justify-center gap-2 shrink-0"
+          >
+            <i class="fa-solid fa-magnifying-glass"></i>
+            <span>Tra cứu lô</span>
+          </button>
+        </div>
+
+        <div class="flex flex-wrap items-center gap-2 font-sans text-xs mb-6">
+          <span class="text-deepBrown/70 font-medium">Mã lô mẫu:</span>
+          <button onclick="fillAndLookup('SH-2026-03')" class="px-3 py-1.5 rounded-full bg-riceGreen/15 text-riceGreen font-semibold hover:bg-riceGreen/25 transition-colors num-tabular">SH-2026-03 (Nếp đục – Chủ lực)</button>
+          <button onclick="fillAndLookup('SH-2026-02')" class="px-3 py-1.5 rounded-full bg-heritageGold/25 text-deepBrown font-semibold hover:bg-heritageGold/40 transition-colors num-tabular">SH-2026-02 (Ngâm đòng lúa)</button>
+          <button onclick="fillAndLookup('SH-2026-01')" class="px-3 py-1.5 rounded-full bg-terracotta/15 text-terracotta font-semibold hover:bg-terracotta/25 transition-colors num-tabular">SH-2026-01 (Chưng cất)</button>
+        </div>
+
+        <!-- Kết quả tra cứu -->
+        <div id="qrResult" class="bg-creamDark rounded-2xl p-6 border border-heritageGold/40 font-sans">
+          <!-- Render bằng JS -->
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 8. CÂU HỎI THƯỜNG GẶP (FAQ ACCORDION) -->
+  <section id="hoi-dap" class="py-20 lg:py-24 bg-cream">
+    <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-2xl mx-auto mb-12">
+        <span class="font-sans text-terracotta font-bold text-xs tracking-[0.18em] uppercase block mb-2.5">Giải đáp nhanh cho khách hàng</span>
+        <h2 class="heading-display font-bold text-3xl sm:text-4xl text-deepBrown mb-3">
+          Câu hỏi <span class="text-riceGreen italic-accent">thường gặp</span>
+        </h2>
+        <div class="gold-divider w-28 mx-auto"></div>
+      </div>
+
+      <div class="space-y-4 font-sans">
+        <!-- FAQ 1 -->
+        <div class="bg-creamDark rounded-2xl border border-heritageGold/35 overflow-hidden shadow-sm">
+          <button type="button" class="faq-btn w-full px-6 py-5 text-left flex items-center justify-between gap-4 hover:bg-heritageGold/5 transition-colors" aria-expanded="true" onclick="toggleFaq(this)">
+            <span class="font-bold text-[15.5px] sm:text-base text-deepBrown leading-snug">Chai Rượu Nếp Đục có lớp lắng màu trắng ở đáy có phải bị hỏng không?</span>
+            <i class="fa-solid fa-chevron-down text-terracotta faq-chevron shrink-0"></i>
+          </button>
+          <div class="faq-panel px-6 pb-5 text-[14.5px] sm:text-[15px] text-deepBrown/80 leading-[1.68] border-t border-heritageGold/20 pt-4">
+            Hoàn toàn không ạ. Rượu Nếp Đục lên men tự nhiên từ gạo nếp Ngự nên còn giữ lại phần tinh bột nếp mịn. Sau một thời gian đứng yên, lớp tinh bột này sẽ lắng nhẹ hoặc tách lớp — chỉ cần lắc đều chai trước khi rót là rượu sánh mịn và thơm béo trở lại. Chỉ nên ngừng dùng nếu rượu có mùi chua gắt hoặc vị lạ bất thường.
+          </div>
+        </div>
+
+        <!-- FAQ 2 -->
+        <div class="bg-creamDark rounded-2xl border border-heritageGold/35 overflow-hidden shadow-sm">
+          <button type="button" class="faq-btn w-full px-6 py-5 text-left flex items-center justify-between gap-4 hover:bg-heritageGold/5 transition-colors" aria-expanded="false" onclick="toggleFaq(this)">
+            <span class="font-bold text-[15.5px] sm:text-base text-deepBrown leading-snug">Đặt mua Rượu Nếp Đục giao đi tỉnh xa có ảnh hưởng chất lượng không?</span>
+            <i class="fa-solid fa-chevron-down text-terracotta faq-chevron shrink-0"></i>
+          </button>
+          <div class="faq-panel hidden px-6 pb-5 text-[14.5px] sm:text-[15px] text-deepBrown/80 leading-[1.68] border-t border-heritageGold/20 pt-4">
+            Khi gửi xa, Ngự Hương Sa Huỳnh sẽ tư vấn phương án đóng gói cẩn thận, hạn chế va đập và tránh nắng nóng. Sau khi nhận hàng, bạn nên đặt chai đứng yên cho ổn định rồi cất vào ngăn mát tủ lạnh trước khi khui thưởng thức. Nếu ở xa và muốn lưu trữ thời gian dài không cần tủ lạnh, bạn có thể cân nhắc hai dòng 35 – 40% Vol (<em>Chưng Cất</em> hoặc <em>Ngâm Đòng Lúa</em>).
+          </div>
+        </div>
+
+        <!-- FAQ 3 -->
+        <div class="bg-creamDark rounded-2xl border border-heritageGold/35 overflow-hidden shadow-sm">
+          <button type="button" class="faq-btn w-full px-6 py-5 text-left flex items-center justify-between gap-4 hover:bg-heritageGold/5 transition-colors" aria-expanded="false" onclick="toggleFaq(this)">
+            <span class="font-bold text-[15.5px] sm:text-base text-deepBrown leading-snug">Nên chọn dòng nào nếu muốn mua biếu tặng hoặc mới thử lần đầu?</span>
+            <i class="fa-solid fa-chevron-down text-terracotta faq-chevron shrink-0"></i>
+          </button>
+          <div class="faq-panel hidden px-6 pb-5 text-[14.5px] sm:text-[15px] text-deepBrown/80 leading-[1.68] border-t border-heritageGold/20 pt-4">
+            Nếu mới thử hoặc thích vị nhẹ êm, dễ uống, <strong>Rượu Nếp Đục (12–15% Vol)</strong> là lựa chọn dễ chiều khẩu vị nhất. Nếu muốn tìm một chai quà biếu sang trọng, mang nét đặc sản riêng của Sa Huỳnh thì nên chọn <strong>Rượu Ngâm Đòng Lúa Nếp Ngự (35–40% Vol)</strong>. Còn người chuộng hương vị truyền thống đậm đà sẽ hợp với <strong>Rượu Nếp Ngự Chưng Cất</strong>.
+          </div>
+        </div>
+
+        <!-- FAQ 4 -->
+        <div class="bg-creamDark rounded-2xl border border-heritageGold/35 overflow-hidden shadow-sm">
+          <button type="button" class="faq-btn w-full px-6 py-5 text-left flex items-center justify-between gap-4 hover:bg-heritageGold/5 transition-colors" aria-expanded="false" onclick="toggleFaq(this)">
+            <span class="font-bold text-[15.5px] sm:text-base text-deepBrown leading-snug">Điểm khác biệt của rượu Ngự Hương Sa Huỳnh so với rượu nấu thủ công thông thường là gì?</span>
+            <i class="fa-solid fa-chevron-down text-terracotta faq-chevron shrink-0"></i>
+          </button>
+          <div class="faq-panel hidden px-6 pb-5 text-[14.5px] sm:text-[15px] text-deepBrown/80 leading-[1.68] border-t border-heritageGold/20 pt-4">
+            Ba điểm khác biệt cốt lõi gồm: (1) dùng 100% giống lúa <em>Nếp Ngự Sa Huỳnh</em> thu mua trực tiếp từ nông hộ địa phương; (2) quá trình lên men được theo dõi nhiệt độ – độ ẩm – pH, chưng cất tách đầu – cuối và lọc khử độc tố (andehit, methanol) để uống êm hơn; (3) đóng chai chuẩn 500ml có mã QR minh bạch từng lô sản xuất.
+          </div>
+        </div>
+
+        <!-- FAQ 5 -->
+        <div class="bg-creamDark rounded-2xl border border-heritageGold/35 overflow-hidden shadow-sm">
+          <button type="button" class="faq-btn w-full px-6 py-5 text-left flex items-center justify-between gap-4 hover:bg-heritageGold/5 transition-colors" aria-expanded="false" onclick="toggleFaq(this)">
+            <span class="font-bold text-[15.5px] sm:text-base text-deepBrown leading-snug">Thương hiệu có nhận đặt số lượng lớn, hộp quà doanh nghiệp hoặc hợp tác phân phối không?</span>
+            <i class="fa-solid fa-chevron-down text-terracotta faq-chevron shrink-0"></i>
+          </button>
+          <div class="faq-panel hidden px-6 pb-5 text-[14.5px] sm:text-[15px] text-deepBrown/80 leading-[1.68] border-t border-heritageGold/20 pt-4">
+            Có. Bạn có thể chọn mục <em>“Bộ quà tặng 3 dòng sản phẩm”</em> trong form bên dưới hoặc liên hệ trực tiếp qua SĐT / Zalo <a href="tel:0333055281" class="font-semibold text-terracotta underline num-tabular">0333055281</a> để trao đổi về số lượng, quy cách hộp quà và chính sách dành cho đại lý / cửa hàng đặc sản.
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 9. LIÊN HỆ, ĐẶT HÀNG & CHÂN TRANG -->
+  <footer id="lien-he" class="bg-creamDark pt-20 pb-10 border-t border-heritageGold/40">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 mb-16">
+        <!-- Cột thông tin liên hệ -->
+        <div class="lg:col-span-5 space-y-6">
+          <div>
+            <span class="font-sans text-terracotta font-bold text-xs tracking-[0.18em] uppercase block mb-2.5">Liên hệ &amp; Hợp tác</span>
+            <h2 class="heading-display font-bold text-3xl sm:text-4xl text-deepBrown mb-3">
+              Ngự Hương <span class="text-riceGreen italic-accent">Sa Huỳnh</span>
+            </h2>
+            <p class="font-sans text-[15px] text-deepBrown/80 leading-[1.65]">
+              Thương hiệu rượu đặc sản chế biến từ giống lúa Nếp Ngự Sa Huỳnh (Quảng Ngãi), kết hợp tinh hoa truyền thống với quy trình sản xuất hiện đại và minh bạch nguồn gốc.
+            </p>
+          </div>
+
+          <div class="space-y-4 pt-2 font-sans">
+            <div class="flex items-start gap-4">
+              <div class="w-10 h-10 rounded-full bg-terracotta/10 text-terracotta flex items-center justify-center shrink-0 mt-0.5">
+                <i class="fa-solid fa-user-tie"></i>
+              </div>
+              <div>
+                <p class="text-[11px] font-bold uppercase tracking-[0.1em] text-deepBrown/60">Đại diện thương hiệu</p>
+                <p class="font-semibold text-[15px] text-deepBrown mt-0.5">Trương Ngọc Chương</p>
+              </div>
+            </div>
+
+            <div class="flex items-start gap-4">
+              <div class="w-10 h-10 rounded-full bg-riceGreen/10 text-riceGreen flex items-center justify-center shrink-0 mt-0.5">
+                <i class="fa-solid fa-phone"></i>
+              </div>
+              <div>
+                <p class="text-[11px] font-bold uppercase tracking-[0.1em] text-deepBrown/60">Điện thoại / Zalo</p>
+                <div class="flex items-center flex-wrap gap-3 mt-0.5">
+                  <a href="tel:0333055281" class="font-semibold text-[15px] text-deepBrown hover:text-terracotta transition-colors num-tabular">0333055281</a>
+                  <a href="https://zalo.me/0333055281" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-riceGreen/15 text-riceGreen text-xs font-bold hover:bg-riceGreen/25 transition-colors">
+                    <i class="fa-regular fa-comment-dots"></i> Nhắn Zalo
+                  </a>
+                </div>
+              </div>
+            </div>
+
+            <div class="flex items-start gap-4">
+              <div class="w-10 h-10 rounded-full bg-heritageGold/25 text-deepBrown flex items-center justify-center shrink-0 mt-0.5">
+                <i class="fa-solid fa-envelope"></i>
+              </div>
+              <div>
+                <p class="text-[11px] font-bold uppercase tracking-[0.1em] text-deepBrown/60">Email kinh doanh</p>
+                <a href="mailto:truongngocchuong311207@gmail.com" class="font-semibold text-[15px] text-deepBrown hover:text-terracotta transition-colors break-all mt-0.5 inline-block">truongngocchuong311207@gmail.com</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Cột Form đặt mua -->
+        <div class="lg:col-span-7">
+          <div class="bg-cream rounded-3xl p-7 sm:p-9 border border-heritageGold/50 shadow-lg">
+            <h3 class="heading-display font-bold text-2xl text-deepBrown mb-2">Gửi yêu cầu đặt mua / tư vấn</h3>
+            <p class="font-sans text-[15px] text-deepBrown/70 mb-6">Chọn sản phẩm và số lượng để xem ước tính chi phí, sau đó để lại thông tin để đội ngũ liên hệ xác nhận.</p>
+
+            <form id="orderForm" class="space-y-4 font-sans">
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                <div>
+                  <label for="customerName" class="block text-xs font-bold text-deepBrown uppercase tracking-[0.06em] mb-1.5">Họ và tên *</label>
+                  <input type="text" id="customerName" required placeholder="Nhập họ tên của bạn" class="w-full px-4 py-3 rounded-xl bg-creamDark border border-heritageGold/40 focus:outline-none focus:ring-2 focus:ring-terracotta text-sm">
+                </div>
+                <div>
+                  <label for="customerPhone" class="block text-xs font-bold text-deepBrown uppercase tracking-[0.06em] mb-1.5">Số điện thoại *</label>
+                  <input type="tel" id="customerPhone" required placeholder="Nhập số điện thoại" class="w-full px-4 py-3 rounded-xl bg-creamDark border border-heritageGold/40 focus:outline-none focus:ring-2 focus:ring-terracotta text-sm num-tabular">
+                </div>
+              </div>
+
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                <div>
+                  <label for="productSelect" class="block text-xs font-bold text-deepBrown uppercase tracking-[0.06em] mb-1.5">Chọn dòng sản phẩm</label>
+                  <select id="productSelect" class="w-full px-4 py-3 rounded-xl bg-creamDark border border-heritageGold/40 focus:outline-none focus:ring-2 focus:ring-terracotta text-sm font-medium num-tabular">
+                    <option value="Rượu Nếp Đục (95.000đ)" data-price="95000">Rượu Nếp Đục (95.000đ)</option>
+                    <option value="Rượu Ngâm Đòng Lúa Nếp Ngự (185.000đ)" data-price="185000">Rượu Ngâm Đòng Lúa Nếp Ngự (185.000đ)</option>
+                    <option value="Rượu Nếp Ngự Chưng Cất (155.000đ)" data-price="155000">Rượu Nếp Ngự Chưng Cất (155.000đ)</option>
+                    <option value="Bộ quà tặng 3 dòng sản phẩm" data-price="0">Bộ quà tặng 3 dòng sản phẩm</option>
+                  </select>
+                </div>
+                <div>
+                  <label for="productQty" class="block text-xs font-bold text-deepBrown uppercase tracking-[0.06em] mb-1.5">Số lượng (chai / bộ)</label>
+                  <input type="number" id="productQty" min="1" value="1" class="w-full px-4 py-3 rounded-xl bg-creamDark border border-heritageGold/40 focus:outline-none focus:ring-2 focus:ring-terracotta text-sm num-tabular">
+                </div>
+              </div>
+
+              <!-- Tạm tính tự động -->
+              <div class="rounded-xl bg-creamDark border border-heritageGold/35 px-4 py-3 flex items-center justify-between gap-3">
+                <span class="text-xs sm:text-sm font-semibold text-deepBrown/75">Ước tính tạm tính <span class="font-normal">(chưa gồm phí vận chuyển)</span></span>
+                <span id="orderEstimate" class="font-bold text-base sm:text-lg text-terracotta num-tabular shrink-0">95.000đ</span>
+              </div>
+
+              <div>
+                <label for="customerNote" class="block text-xs font-bold text-deepBrown uppercase tracking-[0.06em] mb-1.5">Ghi chú thêm</label>
+                <textarea id="customerNote" rows="2" placeholder="Địa chỉ nhận hàng, thời gian mong muốn hoặc yêu cầu hộp quà biếu..." class="w-full px-4 py-3 rounded-xl bg-creamDark border border-heritageGold/40 focus:outline-none focus:ring-2 focus:ring-terracotta text-sm leading-relaxed"></textarea>
+              </div>
+
+              <button type="submit" class="w-full py-3.5 rounded-xl bg-terracotta text-cream font-semibold text-sm sm:text-[15px] hover:bg-terracottaLight transition-all shadow-md flex items-center justify-center gap-2">
+                <i class="fa-solid fa-paper-plane"></i>
+                <span>Tạo yêu cầu đặt hàng</span>
+              </button>
+            </form>
+
+            <!-- Thông báo xác nhận + Sao chép gửi Zalo -->
+            <div id="orderSuccess" class="hidden mt-5 p-5 rounded-2xl bg-riceGreen/10 border border-riceGreen/40 text-deepBrown font-sans text-sm space-y-3">
+              <div class="flex items-start gap-3 text-riceGreen font-semibold leading-relaxed">
+                <i class="fa-solid fa-circle-check text-lg mt-0.5 shrink-0"></i>
+                <span id="orderSuccessText">Yêu cầu của bạn đã được tạo.</span>
+              </div>
+              <p class="text-xs text-deepBrown/75 leading-relaxed">
+                Để được xác nhận nhanh nhất (do trang web chưa kết nối máy chủ gửi đơn tự động), bạn có thể sao chép tóm tắt đơn bên dưới và gửi thẳng qua Zalo:
+              </p>
+              <pre id="orderSummaryPreview" class="bg-cream border border-heritageGold/35 rounded-xl p-3 text-xs text-deepBrown whitespace-pre-wrap font-sans leading-relaxed num-tabular"></pre>
+              <div class="flex flex-col sm:flex-row gap-2.5 pt-1">
+                <button type="button" id="copyOrderBtn" onclick="copyOrderSummary()" class="flex-1 py-2.5 px-4 rounded-xl bg-deepBrown text-cream font-semibold text-xs hover:bg-terracotta transition-colors flex items-center justify-center gap-2">
+                  <i class="fa-regular fa-copy"></i>
+                  <span>Sao chép nội dung đơn</span>
+                </button>
+                <a href="https://zalo.me/0333055281" target="_blank" rel="noopener noreferrer" class="flex-1 py-2.5 px-4 rounded-xl bg-riceGreen text-cream font-semibold text-xs hover:bg-riceGreenLight transition-colors flex items-center justify-center gap-2">
+                  <i class="fa-regular fa-comment-dots"></i>
+                  <span>Mở Zalo (0333055281)</span>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Lưu ý sức khỏe bắt buộc -->
+      <div class="p-4 sm:p-5 rounded-2xl bg-terracotta/10 border border-terracotta/30 text-center mb-8">
+        <p class="font-sans text-xs sm:text-sm font-semibold text-terracotta leading-relaxed flex items-center justify-center gap-2 flex-wrap">
+          <i class="fa-solid fa-triangle-exclamation"></i>
+          <span>LƯU Ý BẮT BUỘC: Không sử dụng cho người dưới 18 tuổi, phụ nữ có thai và người đang điều khiển phương tiện giao thông.</span>
+        </p>
+      </div>
+
+      <div class="text-center font-sans text-xs text-deepBrown/65 border-t border-heritageGold/25 pt-6 leading-relaxed">
+        © 2026 <strong class="font-semibold">Ngự Hương Sa Huỳnh</strong> – Đặc sản Nếp Ngự Quảng Ngãi. Bảo lưu mọi quyền.
+      </div>
+    </div>
+  </footer>
+
+  <!-- CỤM NÚT NỔI GÓC DƯỚI PHẢI (ZALO & LÊN ĐẦU TRANG) -->
+  <div class="fixed bottom-5 right-5 z-30 flex flex-col items-end gap-2.5 font-sans">
+    <button
+      id="backToTopBtn"
+      type="button"
+      onclick="window.scrollTo({ top: 0, behavior: 'smooth' })"
+      class="floating-hidden w-11 h-11 rounded-full bg-cream text-deepBrown border border-heritageGold/60 shadow-lg hover:bg-creamDark transition-all flex items-center justify-center"
+      aria-label="Lên đầu trang"
+    >
+      <i class="fa-solid fa-arrow-up text-sm"></i>
+    </button>
+    <a
+      href="https://zalo.me/0333055281"
+      target="_blank"
+      rel="noopener noreferrer"
+      class="px-4 py-2.5 rounded-full bg-riceGreen text-cream font-bold text-xs shadow-xl hover:bg-riceGreenLight transition-all flex items-center gap-2 border border-cream/30"
+      aria-label="Tư vấn qua Zalo"
+    >
+      <i class="fa-regular fa-comment-dots text-base"></i>
+      <span>Zalo tư vấn</span>
+    </a>
+  </div>
+
+  <!-- MODAL XEM CHI TIẾT SẢN PHẨM -->
+  <div id="productModal" class="fixed inset-0 z-50 hidden items-center justify-center bg-deepBrown/70 backdrop-blur-sm p-4" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="bg-cream rounded-3xl max-w-2xl w-full max-h-[90vh] overflow-y-auto border-2 border-heritageGold shadow-2xl modal-animate">
+      <div id="modalHeader" class="p-6 sm:p-8 text-cream relative">
+        <button onclick="closeProductModal()" class="absolute top-5 right-5 w-9 h-9 rounded-full bg-cream/20 hover:bg-cream/30 text-cream flex items-center justify-center transition-colors" aria-label="Đóng">
+          <i class="fa-solid fa-xmark text-lg"></i>
+        </button>
+        <span id="modalBadge" class="inline-block px-3 py-1 rounded-full bg-cream/20 font-sans text-[11px] font-bold uppercase tracking-[0.08em] mb-3">Dòng sản phẩm</span>
+        <h3 id="modalTitle" class="heading-display font-bold text-2xl sm:text-3xl mb-1.5">Tên sản phẩm</h3>
+        <p id="modalPrice" class="font-sans text-xl sm:text-2xl text-heritageGoldLight font-extrabold num-tabular">Giá bán</p>
+      </div>
+      <div class="p-6 sm:p-8 space-y-5 font-sans">
+        <div class="grid grid-cols-2 gap-4 text-sm">
+          <div class="bg-creamDark p-3.5 rounded-xl border border-heritageGold/30">
+            <span class="block text-[11px] text-deepBrown/60 font-bold uppercase tracking-[0.06em]">Thể tích thực</span>
+            <span id="modalVolume" class="font-bold text-deepBrown mt-0.5 block num-tabular">500ml</span>
+          </div>
+          <div class="bg-creamDark p-3.5 rounded-xl border border-heritageGold/30">
+            <span class="block text-[11px] text-deepBrown/60 font-bold uppercase tracking-[0.06em]">Nồng độ cồn</span>
+            <span id="modalAbv" class="font-bold text-deepBrown mt-0.5 block num-tabular">12 – 15% Vol</span>
+          </div>
+        </div>
+
+        <div>
+          <h4 class="text-xs font-bold uppercase tracking-[0.08em] text-terracotta mb-1.5">Thành phần chính</h4>
+          <p id="modalIngredients" class="text-[15px] text-deepBrown/85 leading-[1.65]"></p>
+        </div>
+
+        <div>
+          <h4 class="text-xs font-bold uppercase tracking-[0.08em] text-riceGreen mb-1.5">Hương vị &amp; Bảo quản</h4>
+          <p id="modalNotes" class="text-[15px] text-deepBrown/85 leading-[1.65]"></p>
+        </div>
+
+        <p class="text-xs text-deepBrown/60 border-t border-heritageGold/25 pt-3 leading-relaxed">
+          <i class="fa-solid fa-circle-info text-heritageGold mr-1"></i>
+          Thưởng thức có trách nhiệm. Không dùng cho người dưới 18 tuổi, phụ nữ có thai và người lái xe.
+        </p>
+
+        <div class="pt-1 flex flex-col sm:flex-row gap-3">
+          <button onclick="selectProductFromModal()" class="flex-1 py-3 rounded-xl bg-terracotta text-cream font-semibold text-sm hover:bg-terracottaLight transition-colors flex items-center justify-center gap-2">
+            <i class="fa-solid fa-bag-shopping"></i>
+            <span>Đặt mua dòng này</span>
+          </button>
+          <button onclick="closeProductModal()" class="py-3 px-6 rounded-xl bg-creamDark text-deepBrown font-semibold text-sm hover:bg-heritageGold/20 transition-colors">
+            Đóng
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- JAVASCRIPT XỬ LÝ TƯƠNG TÁC -->
+  <script>
+    // 1. Toggle Mobile Menu
+    const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+    const mobileMenu = document.getElementById('mobileMenu');
+    mobileMenuBtn.addEventListener('click', () => {
+      const isHidden = mobileMenu.classList.toggle('hidden');
+      mobileMenuBtn.setAttribute('aria-expanded', String(!isHidden));
+    });
+    mobileMenu.querySelectorAll('a').forEach(link => {
+      link.addEventListener('click', () => {
+        mobileMenu.classList.add('hidden');
+        mobileMenuBtn.setAttribute('aria-expanded', 'false');
+      });
+    });
+
+    // 2. Dữ liệu chi tiết 3 dòng sản phẩm
+    const productsData = {
+      nep_duc: {
+        badge: 'Dòng chủ lực',
+        title: 'Rượu Nếp Đục',
+        price: '95.000đ / chai 500ml',
+        selectValue: 'Rượu Nếp Đục (95.000đ)',
+        volume: '500ml',
+        abv: '12 – 15% Vol',
+        headerBg: 'linear-gradient(135deg, #3E6B48 0%, #26442D 100%)',
+        ingredients: 'Gạo nếp Ngự Sa Huỳnh lên men tự nhiên, men truyền thống, nước tinh khiết.',
+        notes: 'Vị béo nhẹ gợi nhớ sữa nếp, nồng độ êm dịu dễ thưởng thức. Do còn giữ tinh bột gạo nếp tự nhiên, rượu có thể lắng mịn dưới đáy — điều này hoàn toàn bình thường. Khuyến nghị bảo quản ngăn mát tủ lạnh ngay khi nhận, lắc đều trước khi rót, đậy kín và dùng sớm sau khi mở nắp (xem HSD in trên nhãn phụ).'
+      },
+      ngam_dong: {
+        badge: 'Quà biếu đặc trưng',
+        title: 'Rượu Ngâm Đòng Lúa Nếp Ngự',
+        price: '185.000đ / chai 500ml',
+        selectValue: 'Rượu Ngâm Đòng Lúa Nếp Ngự (185.000đ)',
+        volume: '500ml (Chai quà biếu)',
+        abv: '35 – 40% Vol',
+        headerBg: 'linear-gradient(135deg, #3B241A 0%, #1D100C 100%)',
+        ingredients: 'Rượu nếp Ngự chưng cất, đòng lúa nếp Ngự non tuyển chọn đúng thời điểm.',
+        notes: 'Ngâm ủ ổn định 3 – 6 tháng tạo sắc vàng thanh nhẹ và hương sữa nếp dịu êm. Rất thích hợp làm quà biếu đặc sản dịp lễ, Tết. Bảo quản nơi khô ráo, thoáng mát, tránh ánh nắng trực tiếp để giữ màu và hương; đậy kín nắp sau khi rót.'
+      },
+      chung_cat: {
+        badge: 'Dòng trải nghiệm',
+        title: 'Rượu Nếp Ngự Chưng Cất',
+        price: '155.000đ / chai 500ml',
+        selectValue: 'Rượu Nếp Ngự Chưng Cất (155.000đ)',
+        volume: '500ml (Chai thủy tinh dày)',
+        abv: '35 – 40% Vol',
+        headerBg: 'linear-gradient(135deg, #8B261D 0%, #591610 100%)',
+        ingredients: '100% gạo nếp Ngự Sa Huỳnh, men truyền thống tuyển chọn, nước tinh khiết.',
+        notes: 'Hương thơm nồng nàn đặc trưng của nếp Ngự, đã qua chưng cất tách đầu – cuối và lọc khử độc tố (andehit, methanol). Bảo quản nơi khô ráo, thoáng mát, tránh ánh nắng trực tiếp và vặn chặt nắp chai sau mỗi lần sử dụng.'
+      }
+    };
+
+    let currentModalProduct = null;
+
+    function openProductModal(key) {
+      const data = productsData[key];
+      if (!data) return;
+      currentModalProduct = data;
+
+      document.getElementById('modalHeader').style.background = data.headerBg;
+      document.getElementById('modalBadge').textContent = data.badge;
+      document.getElementById('modalTitle').textContent = data.title;
+      document.getElementById('modalPrice').textContent = data.price;
+      document.getElementById('modalVolume').textContent = data.volume;
+      document.getElementById('modalAbv').textContent = data.abv;
+      document.getElementById('modalIngredients').textContent = data.ingredients;
+      document.getElementById('modalNotes').textContent = data.notes;
+
+      const modal = document.getElementById('productModal');
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
+      document.body.classList.add('overflow-hidden');
+    }
+
+    function closeProductModal() {
+      const modal = document.getElementById('productModal');
+      modal.classList.add('hidden');
+      modal.classList.remove('flex');
+      document.body.classList.remove('overflow-hidden');
+    }
+
+    function selectProductFromModal() {
+      if (currentModalProduct) {
+        document.getElementById('productSelect').value = currentModalProduct.selectValue;
+        updateOrderEstimate();
+      }
+      closeProductModal();
+      document.getElementById('lien-he').scrollIntoView({ behavior: 'smooth' });
+    }
+
+    function selectGiftBoxOrder() {
+      document.getElementById('productSelect').value = 'Bộ quà tặng 3 dòng sản phẩm';
+      updateOrderEstimate();
+      document.getElementById('lien-he').scrollIntoView({ behavior: 'smooth' });
+    }
+
+    // Đóng modal khi bấm ra ngoài hoặc nhấn phím Escape
+    document.getElementById('productModal').addEventListener('click', (e) => {
+      if (e.target.id === 'productModal') closeProductModal();
+    });
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape' && !document.getElementById('productModal').classList.contains('hidden')) {
+        closeProductModal();
+      }
+    });
+
+    // 3. Tra cứu mã QR lô sản xuất
+    const batches = {
+      'SH-2026-03': {
+        code: 'SH-2026-03',
+        product: 'Rượu Nếp Đục (500ml)',
+        origin: 'Vùng trồng lúa Nếp Ngự Sa Huỳnh, TX. Đức Phổ, Quảng Ngãi',
+        date: '20/11/2026',
+        process: 'Lên men tự nhiên nồng độ nhẹ 12–15% Vol • Ép lọc thanh trùng',
+        storage: 'Khuyến nghị bảo quản ngăn mát tủ lạnh; lắc đều trước khi rót; dùng sớm sau khi mở nắp (xem HSD trên nhãn phụ).',
+        status: 'Đạt kiểm định nội bộ – Dòng chủ lực'
+      },
+      'SH-2026-02': {
+        code: 'SH-2026-02',
+        product: 'Rượu Ngâm Đòng Lúa Nếp Ngự (500ml)',
+        origin: 'Vùng trồng lúa Nếp Ngự Sa Huỳnh, TX. Đức Phổ, Quảng Ngãi',
+        date: '02/10/2026',
+        process: 'Ngâm ủ đòng lúa non tuyển chọn 3–6 tháng trong chum sành hạ thổ',
+        storage: 'Nơi khô ráo, thoáng mát, tránh ánh nắng trực tiếp để giữ sắc vàng thanh; đậy kín nắp sau khi rót.',
+        status: 'Đạt kiểm định nội bộ – Dòng quà biếu đặc trưng'
+      },
+      'SH-2026-01': {
+        code: 'SH-2026-01',
+        product: 'Rượu Nếp Ngự Chưng Cất (500ml)',
+        origin: 'Vùng trồng lúa Nếp Ngự Sa Huỳnh, TX. Đức Phổ, Quảng Ngãi',
+        date: '15/09/2026',
+        process: 'Lên men kiểm soát nhiệt độ • Chưng cất tách đầu – cuối • Lọc khử andehit/methanol',
+        storage: 'Nơi khô ráo, thoáng mát, tránh ánh nắng trực tiếp; vặn chặt nắp chai để tránh bay hương.',
+        status: 'Đạt kiểm định nội bộ – Dòng trải nghiệm'
+      }
+    };
+
+    function fillAndLookup(code) {
+      document.getElementById('qrBatchInput').value = code;
+      lookupBatch();
+    }
+
+    function lookupBatch() {
+      const code = document.getElementById('qrBatchInput').value.trim().toUpperCase();
+      const resultDiv = document.getElementById('qrResult');
+      const info = batches[code];
+
+      if (info) {
+        resultDiv.innerHTML = `
+          <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 pb-4 mb-4 border-b border-heritageGold/30">
+            <div>
+              <span class="text-[11px] font-bold uppercase tracking-[0.12em] text-riceGreen">Thông tin lô hợp lệ</span>
+              <h4 class="font-sans font-bold text-lg sm:text-xl text-deepBrown leading-snug mt-0.5">${info.product}</h4>
+            </div>
+            <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-riceGreen/15 text-riceGreen text-xs font-semibold shrink-0 num-tabular">
+              <i class="fa-solid fa-circle-check"></i> Mã lô: ${info.code}
+            </span>
+          </div>
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 text-sm leading-[1.6]">
+            <div><span class="text-deepBrown/60 font-semibold">Vùng nguyên liệu:</span><p class="font-medium text-deepBrown mt-0.5">${info.origin}</p></div>
+            <div><span class="text-deepBrown/60 font-semibold">Ngày đóng lô:</span><p class="font-medium text-deepBrown mt-0.5 num-tabular">${info.date}</p></div>
+            <div><span class="text-deepBrown/60 font-semibold">Quy trình áp dụng:</span><p class="font-medium text-deepBrown mt-0.5">${info.process}</p></div>
+            <div><span class="text-deepBrown/60 font-semibold">Trạng thái:</span><p class="font-bold text-riceGreen mt-0.5">${info.status}</p></div>
+            <div class="sm:col-span-2 pt-3 border-t border-heritageGold/25 flex items-start gap-2.5">
+              <i class="fa-solid fa-temperature-low text-terracotta mt-1 shrink-0"></i>
+              <div><span class="text-deepBrown/60 font-semibold">Khuyến nghị bảo quản:</span> <span class="text-deepBrown font-medium">${info.storage}</span></div>
+            </div>
+          </div>
+        `;
+      } else {
+        resultDiv.innerHTML = `
+          <div class="text-center py-4 text-sm leading-relaxed">
+            <i class="fa-solid fa-circle-exclamation text-terracotta text-2xl mb-2"></i>
+            <p class="font-bold text-deepBrown">Không tìm thấy mã lô "${code.replace(/[<>&"]/g, '')}"</p>
+            <p class="text-deepBrown/70 mt-1">Vui lòng thử các mã lô mẫu: <strong class="num-tabular">SH-2026-03</strong>, <strong class="num-tabular">SH-2026-02</strong> hoặc <strong class="num-tabular">SH-2026-01</strong>.</p>
+          </div>
+        `;
+      }
+    }
+
+    document.getElementById('qrBatchInput').addEventListener('keydown', (e) => {
+      if (e.key === 'Enter') {
+        e.preventDefault();
+        lookupBatch();
+      }
+    });
+
+    // Hiển thị sẵn lô SH-2026-03 (dòng chủ lực)
+    lookupBatch();
+
+    // 4. Accordion FAQ
+    function toggleFaq(btn) {
+      const expanded = btn.getAttribute('aria-expanded') === 'true';
+      const panel = btn.nextElementSibling;
+      btn.setAttribute('aria-expanded', String(!expanded));
+      panel.classList.toggle('hidden', expanded);
+    }
+
+    // 5. Tính ước tính tạm tính & xử lý Form đặt hàng
+    const productSelect = document.getElementById('productSelect');
+    const productQty = document.getElementById('productQty');
+    const orderEstimate = document.getElementById('orderEstimate');
+    let lastOrderSummaryText = '';
+
+    function formatVnd(amount) {
+      return new Intl.NumberFormat('vi-VN').format(amount) + 'đ';
+    }
+
+    function updateOrderEstimate() {
+      const selectedOption = productSelect.options[productSelect.selectedIndex];
+      const unitPrice = parseInt(selectedOption.getAttribute('data-price'), 10) || 0;
+      const qty = Math.max(1, parseInt(productQty.value, 10) || 1);
+
+      if (unitPrice > 0) {
+        orderEstimate.textContent = formatVnd(unitPrice * qty);
+      } else {
+        orderEstimate.textContent = 'Báo giá theo số lượng';
+      }
+    }
+
+    productSelect.addEventListener('change', updateOrderEstimate);
+    productQty.addEventListener('input', updateOrderEstimate);
+    updateOrderEstimate();
+
+    document.getElementById('orderForm').addEventListener('submit', (e) => {
+      e.preventDefault();
+      const name = document.getElementById('customerName').value.trim();
+      const phone = document.getElementById('customerPhone').value.trim();
+      const product = productSelect.value;
+      const qty = Math.max(1, parseInt(productQty.value, 10) || 1);
+      const note = document.getElementById('customerNote').value.trim();
+      const selectedOption = productSelect.options[productSelect.selectedIndex];
+      const unitPrice = parseInt(selectedOption.getAttribute('data-price'), 10) || 0;
+      const totalLabel = unitPrice > 0 ? formatVnd(unitPrice * qty) + ' (chưa gồm phí ship)' : 'Liên hệ báo giá theo số lượng';
+
+      lastOrderSummaryText = [
+        'YÊU CẦU ĐẶT HÀNG – NGỰ HƯƠNG SA HUỲNH',
+        `• Họ tên: ${name}`,
+        `• SĐT: ${phone}`,
+        `• Sản phẩm: ${product}`,
+        `• Số lượng: ${qty}`,
+        `• Tạm tính: ${totalLabel}`,
+        note ? `• Ghi chú: ${note}` : null
+      ].filter(Boolean).join('\n');
+
+      document.getElementById('orderSuccessText').textContent =
+        `Cảm ơn ${name}! Yêu cầu đặt ${qty} × "${product}" đã được tạo thành công.`;
+      document.getElementById('orderSummaryPreview').textContent = lastOrderSummaryText;
+      const copyBtn = document.getElementById('copyOrderBtn');
+      copyBtn.innerHTML = '<i class="fa-regular fa-copy"></i><span>Sao chép nội dung đơn</span>';
+      document.getElementById('orderSuccess').classList.remove('hidden');
+
+      e.target.reset();
+      productQty.value = 1;
+      updateOrderEstimate();
+    });
+
+    function copyOrderSummary() {
+      if (!lastOrderSummaryText) return;
+      const copyBtn = document.getElementById('copyOrderBtn');
+      const setCopied = () => {
+        copyBtn.innerHTML = '<i class="fa-solid fa-check"></i><span>Đã sao chép nội dung đơn</span>';
+        setTimeout(() => {
+          copyBtn.innerHTML = '<i class="fa-regular fa-copy"></i><span>Sao chép nội dung đơn</span>';
+        }, 2500);
+      };
+
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(lastOrderSummaryText).then(setCopied).catch(() => fallbackCopy(lastOrderSummaryText, setCopied));
+      } else {
+        fallbackCopy(lastOrderSummaryText, setCopied);
+      }
+    }
+
+    function fallbackCopy(text, onDone) {
+      const textarea = document.createElement('textarea');
+      textarea.value = text;
+      textarea.style.position = 'fixed';
+      textarea.style.opacity = '0';
+      document.body.appendChild(textarea);
+      textarea.select();
+      try {
+        document.execCommand('copy');
+        onDone();
+      } catch (err) {
+        // Bỏ qua nếu trình duyệt chặn copy tự động
+      }
+      document.body.removeChild(textarea);
+    }
+
+    // 6. Hiện / ẩn nút Lên đầu trang khi cuộn
+    const backToTopBtn = document.getElementById('backToTopBtn');
+    window.addEventListener('scroll', () => {
+      if (window.scrollY > 400) {
+        backToTopBtn.classList.remove('floating-hidden');
+      } else {
+        backToTopBtn.classList.add('floating-hidden');
+      }
+    }, { passive: true });
+  </script>
+</body>
+</html>
